@@ -1,0 +1,9 @@
+node_modules/
+frontend/.next/
+frontend/out/
+.env
+.env*.local
+.DS_Store
+*.log
+agent.md
+design.md
