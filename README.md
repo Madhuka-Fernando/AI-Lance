@@ -45,6 +45,16 @@ Make sure you have the following installed:
 >
 > **Note for Docker users:** Make sure your SQL Server container is running (`docker start sqlserver`) before starting the backend.
 
+<details>
+<summary>How to enable Mixed Mode & Port 1433 on Local Windows SSMS (click to expand)</summary>
+
+1. **Enable Mixed Mode:** In SSMS, right-click the server → **Properties** → **Security** → select **SQL Server and Windows Authentication mode** → click **OK**.
+2. **Enable `sa` login:** Expand **Security → Logins** → right-click **`sa`** → **Properties** → set a password under **General**, set **Login: Enabled** under **Status** → click **OK**.
+3. **Enable TCP/IP on Port 1433:** Open **SQL Server Configuration Manager** → **SQL Server Network Configuration** → **Protocols for SQLEXPRESS** (or MSSQLSERVER) → enable **TCP/IP** → right-click **TCP/IP → Properties → IP Addresses** → under **IPAll**, clear **TCP Dynamic Ports** and set **TCP Port** to `1433`.
+4. **Restart SQL Server:** In Configuration Manager → **SQL Server Services** → right-click your SQL Server service → **Restart**.
+
+</details>
+
 ---
 
 ### Step 2: Set Up and Run the Backend
