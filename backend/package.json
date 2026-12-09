@@ -13,6 +13,9 @@
     "express": "^5.3.0",
     "mssql": "^12.8.3"
   },
+  "optionalDependencies": {
+    "msnodesqlv8": "^4.3.0"
+  },
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
